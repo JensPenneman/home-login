@@ -16,7 +16,7 @@ services:
   # The identity provider at https://${LOGIN_HOST}.
   pocket-id:
     # 2.x: minor releases stay compatible
-    image: ghcr.io/pocket-id/pocket-id:v2
+    image: ghcr.io/pocket-id/pocket-id:v3
     restart: unless-stopped
     environment:
       TZ: ${TZ:-Europe/Brussels}
